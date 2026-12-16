@@ -2,6 +2,7 @@ allowBuilds:
   '@swc/core': false
   cbor-extract: false
   esbuild: false
+  sharp: false
 
 # Scoped overrides for vulnerable transitive dependencies pinned by latest
 # upstream releases. Remove each override once upstream updates:
